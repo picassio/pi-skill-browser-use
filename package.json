@@ -1,0 +1,11 @@
+{
+  "name": "pi-skill-browser-use",
+  "version": "1.0.0",
+  "description": "Pi skill for browser-use — AI-powered browser automation CLI with persistent sessions, element interaction, screenshots, cookies, Python scripting, and cloud browser support.",
+  "keywords": ["pi-package", "browser-use", "browser", "automation", "cdp", "skill", "web"],
+  "license": "MIT",
+  "type": "module",
+  "pi": {
+    "skills": ["./skills"]
+  }
+}
